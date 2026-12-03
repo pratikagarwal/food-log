@@ -997,6 +997,18 @@
   </div>
   <section id="owner-sakshi" class="owner-panel" role="tabpanel" aria-labelledby="owner-tab-sakshi" hidden>
   <h2>Sakshi's food log</h2>
+  <section aria-labelledby="sakshi-dec-3-heading">
+    <h2 id="sakshi-dec-3-heading">Thursday, December 3, 2026</h2>
+    <ol class="entries">
+      <li class="entry" data-dish="dish-rajma-brown-rice-raita-sauteed-veg"><div class="time">7:05 PM</div><div class="entry-body"><p class="item">Dinner (home): rajma curry over brown rice, veg raita-style salad, sauteed beans, broccoli, carrot and mushrooms (~1 cup rajma, ~1.25 cups brown rice, ~1/2 cup salad, ~1 cup vegetables; no seconds)</p><p class="estimate">Estimate: ~25g protein, ~650 kcal, ~7g sugar (estimate from Sakshi&#39;s Instinct, not measured)</p><figure><img data-photo="sakshi-dec3-1" alt="White plate with rajma curry over brown rice, a raita-style salad of chopped vegetables, and sauteed green beans, broccoli, carrot and mushrooms, with serving bowls of rajma and rice behind"></figure><p class="note">Photo and description sent by Sakshi&#39;s Instinct at 7:07 PM IST on Dec 3; eaten about 7:05 PM. From Charvi&#39;s Dec 3 plan, with rajma (leftover) in place of choley. Quantities as reported by her Instinct: about 1 cup rajma, 1.25 cups brown rice, 1/2 cup salad, 1 cup vegetables, no seconds. Numbers are her Instinct&#39;s estimate, not measured, published as reported.</p><div class="rating" role="group" aria-label="Rate this meal"><button type="button" data-rating="down" aria-label="Thumbs down" aria-pressed="false">&#128078;</button><button type="button" data-rating="up" aria-label="Thumbs up" aria-pressed="false">&#128077;</button><button type="button" data-rating="double-up" aria-label="Double thumbs up" aria-pressed="false">&#128077;&#128077;</button></div></div></li>
+    </ol>
+    <div class="totals-block" aria-labelledby="sakshi-dec-3-totals-heading">
+      <h2 id="sakshi-dec-3-totals-heading">Estimated totals</h2>
+      <div class="totals">
+        <div class="total"><strong>Day total</strong><span>~25g protein, ~650 kcal, ~7g sugar</span></div>
+      </div>
+    </div>
+  </section>
   <section aria-labelledby="sakshi-nov-19-heading">
     <h2 id="sakshi-nov-19-heading">Thursday, November 19, 2026</h2>
     <ol class="entries">
@@ -1136,6 +1148,7 @@
   // Canonical dish registry: one stable key per dish, shared across every day it appears on.
   // New dish? Add a line here, then use its key as data-dish on the day's entry.
   const DISHES = {
+    'dish-rajma-brown-rice-raita-sauteed-veg': 'Rajma curry with brown rice, raita-style salad and sauteed vegetables',
     'dish-edamame-paneer-curry-rice-cabbage': 'Green edamame and low-fat paneer curry with rice and cabbage sabzi',
     'dish-paneer-quinoa-veg-curd': 'Paneer quinoa with vegetables and curd',
     'dish-tofu-masala-methi-moong-ragi-roti': 'Tofu masala, methi moong dal sabzi, ragi roti, mangodi gravy and beetroot',
