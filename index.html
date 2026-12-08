@@ -997,6 +997,18 @@
   </div>
   <section id="owner-sakshi" class="owner-panel" role="tabpanel" aria-labelledby="owner-tab-sakshi" hidden>
   <h2>Sakshi's food log</h2>
+  <section aria-labelledby="sakshi-dec-8-heading">
+    <h2 id="sakshi-dec-8-heading">Tuesday, December 8, 2026</h2>
+    <ol class="entries">
+      <li class="entry" data-dish="dish-baingan-bharta-matar-paneer-bhurji-roti"><div class="time">7:04 PM</div><div class="entry-body"><p class="item">Dinner (home): baingan bharta (~1/2 cup, in place of the plan&#39;s Gujarati dish), matar ki sabzi (~3/4 cup), paneer bhurji (~3/4 cup, ~100 g paneer), kachumber (~1/2 cup), 1 roti (bajra or mixed atta, unsure)</p><p class="estimate">Estimate: ~28g protein, ~620 kcal, ~9g sugar (estimate from Sakshi&#39;s Instinct, +/-15%, not measured)</p><figure><img data-photo="sakshi-dec8-1" alt="White plate with baingan bharta, matar ki sabzi, paneer bhurji, a kachumber salad of chopped onion, tomato and cucumber, and one roti"></figure><p class="note">Photo and description sent by Sakshi&#39;s Instinct on Dec 8; eaten about 7:04 PM IST. Quantities as reported by her Instinct: about 1/2 cup baingan bharta (in place of the planned Gujarati dish), about 3/4 cup matar ki sabzi, about 3/4 cup paneer bhurji (about 100 g paneer), about 1/2 cup kachumber, and 1 roti (bajra or mixed atta, not confirmed). Whole plate eaten, no seconds. Numbers are her Instinct&#39;s estimate (+/-15%), not measured, published as reported.</p><div class="rating" role="group" aria-label="Rate this meal"><button type="button" data-rating="down" aria-label="Thumbs down" aria-pressed="false">&#128078;</button><button type="button" data-rating="up" aria-label="Thumbs up" aria-pressed="false">&#128077;</button><button type="button" data-rating="double-up" aria-label="Double thumbs up" aria-pressed="false">&#128077;&#128077;</button></div></div></li>
+    </ol>
+    <div class="totals-block" aria-labelledby="sakshi-dec-8-totals-heading">
+      <h2 id="sakshi-dec-8-totals-heading">Estimated totals</h2>
+      <div class="totals">
+        <div class="total"><strong>Day total</strong><span>~28g protein, ~620 kcal, ~9g sugar</span></div>
+      </div>
+    </div>
+  </section>
   <section aria-labelledby="sakshi-dec-7-heading">
     <h2 id="sakshi-dec-7-heading">Monday, December 7, 2026</h2>
     <ol class="entries">
@@ -1172,6 +1184,7 @@
   // Canonical dish registry: one stable key per dish, shared across every day it appears on.
   // New dish? Add a line here, then use its key as data-dish on the day's entry.
   const DISHES = {
+    'dish-baingan-bharta-matar-paneer-bhurji-roti': 'Baingan bharta, matar ki sabzi, paneer bhurji, kachumber and roti',
     'dish-kadhi-pakora-red-rice-paneer-peppers': 'Kadhi pakora with red rice, spiced paneer and sauteed peppers',
     'dish-tofu-pepper-sprout-stirfry-roti-zucchini-rice': 'Tofu and pepper-sprout stir fry with roti, zucchini sabzi, paneer cashew gravy and rice',
     'dish-rajma-brown-rice-raita-sauteed-veg': 'Rajma curry with brown rice, raita-style salad and sauteed vegetables',
